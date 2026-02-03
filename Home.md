@@ -4,6 +4,6 @@ J'ai développé Course_de_voitures avec une interface en français pour tester 
 
 Ce jeu entièrement jouable est mon premier jeu publié sur GitHub.
 
-Je n'ai pas introduit de pub dans ce jeu, sauf la mention du moteur de eu utilisé GDevelop, car j'ai utilisé un compte gratuit pour créer ce jeu 2D / 3D.
+Je n'ai pas introduit de pub dans ce jeu, sauf la mention du moteur de jeu utilisé GDevelop, car j'ai utilisé un compte gratuit pour créer ce jeu 2D / 3D.
 
 Vous pouvez jouez au clavier avec les fleches de direction, mais aussi avec des manettes connectées à votre ordinateur personnel.
